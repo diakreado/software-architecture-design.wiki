@@ -23,6 +23,6 @@
 
 ### Предполагаемый стек
 
-Backend: Go or Python or Node.js
-Frontend: React or native JS + html + css
-Database: MySQL or PostgreSQL or MongoDB
+* Backend: Go or Python or Node.js
+* Frontend: React or native JS + html + css
+* Database: MySQL or PostgreSQL or MongoDB
