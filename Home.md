@@ -25,4 +25,4 @@
 
 * Backend: Go or Python or Node.js
 * Frontend: React or native JS + html + css
-* Database: MySQL or PostgreSQL or MongoDB
+* Database: SQLite or MySQL or PostgreSQL or MongoDB
